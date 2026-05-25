@@ -15,12 +15,12 @@ class CartPage {
     
     // ******  Helper methods  ******
 
-    // Instantiate "UploadComponent" class (create an objet of that class) and return it
+    // Method to instantiate "UploadComponent" class (create an objet of that class) and return it
     uploadComponent () {
         return new UploadComponent(this.page);
     }
 
-    // Navigate to an specific url
+    // Navigate to the given url ("cart" page)
     async navigate () {
         await this.page.goto('/cart/');
     }

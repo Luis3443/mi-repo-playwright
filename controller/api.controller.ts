@@ -8,7 +8,9 @@ class APIController {
     // Method to initialize the request context
     async init() {
         // Creating a new request context (providing the base URL) and assign it to the variable of type "APIRequestContext"
-        this.fakerApi = await request.newContext ( {baseURL: 'https://jsonplaceholder.typicode.com/'} );
+        this.fakerApi = await request.newContext ( {
+                baseURL: 'https://jsonplaceholder.typicode.com/'
+        } );
     }
 
     // Method to call the https request (GET) for "users" and get its response.
@@ -17,6 +19,8 @@ class APIController {
         const response = await this.fakerApi.get('users')
         // Converting the API response (in json format) and save it in a variable.
         const responseBody = await response.json(); 
+        // Printing the API response
+        console.log("\n Response of 'GET' method: \n", responseBody);  // For debbuging purposes
         // Getting the first user from the API response and returning it.
         return  responseBody[0];
     }

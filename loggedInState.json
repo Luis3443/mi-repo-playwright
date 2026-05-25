@@ -2,7 +2,7 @@
   "cookies": [
     {
       "name": "wordpress_sec_bcee46caf8128c4169fb42a56c1b36e7",
-      "value": "practiceuser1%7C1777569871%7Cbklt7jDbhY8ZG97HASjzB1zUmcvnQyGHR15QCbtzRSS%7C57457649a17550aa97f535cbb8a910629e0054e0a2c42b1d8043ea413442780d",
+      "value": "practiceuser1%7C1779662996%7CmHHb0FFFzB70WSzSuKxIHHcNGVuK5sFoySCV2uaz9YI%7C659825464929f671f2e2188c9f625f0247043310e44059fda42fec7af89dafce",
       "domain": "practice.sdetunicorns.com",
       "path": "/wp-content/plugins",
       "expires": -1,
@@ -12,7 +12,7 @@
     },
     {
       "name": "wordpress_sec_bcee46caf8128c4169fb42a56c1b36e7",
-      "value": "practiceuser1%7C1777569871%7Cbklt7jDbhY8ZG97HASjzB1zUmcvnQyGHR15QCbtzRSS%7C57457649a17550aa97f535cbb8a910629e0054e0a2c42b1d8043ea413442780d",
+      "value": "practiceuser1%7C1779662996%7CmHHb0FFFzB70WSzSuKxIHHcNGVuK5sFoySCV2uaz9YI%7C659825464929f671f2e2188c9f625f0247043310e44059fda42fec7af89dafce",
       "domain": "practice.sdetunicorns.com",
       "path": "/wp-admin",
       "expires": -1,
@@ -22,10 +22,10 @@
     },
     {
       "name": "wp_wpfileupload_bcee46caf8128c4169fb42a56c1b36e7",
-      "value": "SGLSdGcngTK93b9snjYDPaF5ATC4YHDW",
+      "value": "1aG6krHWZKdL5TfBSfthrNRCkGcNncNr",
       "domain": "practice.sdetunicorns.com",
       "path": "/",
-      "expires": 1777569870.061785,
+      "expires": 1779662994.299117,
       "httpOnly": false,
       "secure": true,
       "sameSite": "Lax"
@@ -42,7 +42,7 @@
     },
     {
       "name": "sbjs_current_add",
-      "value": "fd%3D2026-04-28%2017%3A24%3A30%7C%7C%7Cep%3Dhttps%3A%2F%2Fpractice.sdetunicorns.com%2Fmy-account%2F%7C%7C%7Crf%3D%28none%29",
+      "value": "fd%3D2026-05-22%2022%3A49%3A54%7C%7C%7Cep%3Dhttps%3A%2F%2Fpractice.sdetunicorns.com%2Fmy-account%2F%7C%7C%7Crf%3D%28none%29",
       "domain": ".practice.sdetunicorns.com",
       "path": "/",
       "expires": -1,
@@ -52,7 +52,7 @@
     },
     {
       "name": "sbjs_first_add",
-      "value": "fd%3D2026-04-28%2017%3A24%3A30%7C%7C%7Cep%3Dhttps%3A%2F%2Fpractice.sdetunicorns.com%2Fmy-account%2F%7C%7C%7Crf%3D%28none%29",
+      "value": "fd%3D2026-05-22%2022%3A49%3A54%7C%7C%7Cep%3Dhttps%3A%2F%2Fpractice.sdetunicorns.com%2Fmy-account%2F%7C%7C%7Crf%3D%28none%29",
       "domain": ".practice.sdetunicorns.com",
       "path": "/",
       "expires": -1,
@@ -95,7 +95,7 @@
       "value": "pgs%3D1%7C%7C%7Ccpg%3Dhttps%3A%2F%2Fpractice.sdetunicorns.com%2Fmy-account%2F",
       "domain": ".practice.sdetunicorns.com",
       "path": "/",
-      "expires": 1777398870,
+      "expires": 1779491994,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -105,7 +105,7 @@
       "value": "%22%22",
       "domain": ".sdetunicorns.com",
       "path": "/",
-      "expires": 1811957070.829838,
+      "expires": 1814050195.02352,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -115,7 +115,7 @@
       "value": "%22%22",
       "domain": ".sdetunicorns.com",
       "path": "/",
-      "expires": 1777656270,
+      "expires": 1779749395,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -125,24 +125,24 @@
       "value": "%22%22",
       "domain": ".sdetunicorns.com",
       "path": "/",
-      "expires": 1808933070,
+      "expires": 1811026195,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "tk_ai",
-      "value": "GqYym3QKtRKZAyuwyYNLhCen",
+      "value": "n9YfSEBYJofkrpbITs+5hX5B",
       "domain": "practice.sdetunicorns.com",
       "path": "/",
-      "expires": 1808933070,
+      "expires": 1811026195,
       "httpOnly": false,
       "secure": true,
       "sameSite": "Strict"
     },
     {
       "name": "wordpress_logged_in_bcee46caf8128c4169fb42a56c1b36e7",
-      "value": "practiceuser1%7C1777569871%7Cbklt7jDbhY8ZG97HASjzB1zUmcvnQyGHR15QCbtzRSS%7C61017c101319f6a9c7223a79930b45705a02d9d7193ae23728d3efd3558410f7",
+      "value": "practiceuser1%7C1779662996%7CmHHb0FFFzB70WSzSuKxIHHcNGVuK5sFoySCV2uaz9YI%7C816ca5f340d054a3a3e81feef1f4cc3977c4ecb6f06b6dce742ce607b0ab27c9",
       "domain": "practice.sdetunicorns.com",
       "path": "/",
       "expires": -1,
@@ -172,10 +172,10 @@
     },
     {
       "name": "wp_woocommerce_session_bcee46caf8128c4169fb42a56c1b36e7",
-      "value": "175%7C1778001873%7C1777483473%7C%24generic%24Qxp4dSpJV3ksQUQtaRTo0l6iQwwO7KFDoBPTUchk",
+      "value": "175%7C1780094997%7C1779576597%7C%24generic%24_BrjS0TVrn8rcalcLz04rn3XizxxpUXMT9q4RIWY",
       "domain": "practice.sdetunicorns.com",
       "path": "/",
-      "expires": 1778001873.372691,
+      "expires": 1780094997.554331,
       "httpOnly": true,
       "secure": true,
       "sameSite": "Lax"
